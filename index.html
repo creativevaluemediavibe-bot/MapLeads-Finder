@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — MapLeads Finder</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #F9FAFB;
+      color: #111827;
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 12px;
+      padding: 40px 44px;
+      box-shadow: 0 2px 12px rgba(17, 24, 39, 0.04);
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #E5E7EB;
+      margin-bottom: 28px;
+    }
+
+    .logo {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #111827;
+      line-height: 1.25;
+    }
+
+    .header p {
+      font-size: 13.5px;
+      color: #6B7280;
+      margin-top: 2px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #EBF3FE;
+      color: #146EE6;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      color: #111827;
+      margin: 26px 0 10px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #374151;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      margin: 8px 0 14px 20px;
+      color: #374151;
+      font-size: 15px;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    strong {
+      color: #111827;
+    }
+
+    .highlight-box {
+      background: #EBF3FE;
+      border-left: 4px solid #146EE6;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin: 18px 0 22px;
+      font-size: 14.5px;
+      color: #1E3A8A;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13.5px;
+      background: #F3F4F6;
+      padding: 2px 5px;
+      border-radius: 4px;
+      color: #111827;
+    }
+
+    a {
+      color: #146EE6;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 34px;
+      padding-top: 20px;
+      border-top: 1px solid #E5E7EB;
+      font-size: 13.5px;
+      color: #6B7280;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 26px 20px;
+      }
+
+      .header h1 {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <svg class="logo" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="17" cy="17" r="17" fill="#146EE6" />
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M17 7.5C13.134 7.5 10 10.634 10 14.5C10 19.75 17 26.5 17 26.5C17 26.5 24 19.75 24 14.5C24 10.634 20.866 7.5 17 7.5ZM17 17.25C15.4812 17.25 14.25 16.0188 14.25 14.5C14.25 12.9812 15.4812 11.75 17 11.75C18.5188 11.75 19.75 12.9812 19.75 14.5C19.75 16.0188 18.5188 17.25 17 17.25Z" fill="#FFFFFF" />
+      </svg>
+      <div>
+        <h1>Privacy Policy</h1>
+        <p>MapLeads Finder Chrome Extension</p>
+      </div>
+    </header>
+
+    <span class="badge">Effective Date: December 17, 2026</span>
+
+    <div class="highlight-box">
+      <strong>Summary:</strong> MapLeads Finder runs 100% locally inside your browser. It does not collect, sell, share, or transmit your personal data to any external server or third party.
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>
+      MapLeads Finder ("the extension") helps users discover business websites from Google Maps search results and automatically open each business's Contact Us page in a background tab while preventing duplicate visits. Your privacy is fully respected: all processing happens solely on your device.
+    </p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>To function properly, MapLeads Finder stores limited operational data strictly inside your browser using Chrome's built-in storage APIs:</p>
+    <ul>
+      <li><strong>Session storage (<code>chrome.storage.session</code>):</strong> Temporarily saves your current popup Keyword and Location inputs, tracks the active Google Maps search tab, and tracks background tabs opened by the extension during the current browser session. This data is automatically cleared when the browser closes.</li>
+      <li><strong>Local storage (<code>chrome.storage.local</code>):</strong> Saves visited business domains, normalized URLs, Google Maps place IDs, and per-query batch progress (up to 60 per batch) so already-processed businesses are highlighted in purple and never opened twice.</li>
+    </ul>
+    <p>None of this data is ever uploaded, synced to an external database, or accessible to the developer.</p>
+
+    <h2>3. Data We Do Not Collect</h2>
+    <p>MapLeads Finder does <strong>not</strong> collect, store, or transmit:</p>
+    <ul>
+      <li>Personally identifiable information (name, email, phone number, address)</li>
+      <li>Financial, payment, health, or authentication information</li>
+      <li>Personal communications or general browser history</li>
+      <li>Device location, GPS coordinates, or IP addresses</li>
+      <li>Analytics, tracking pixels, cookies, or usage telemetry</li>
+    </ul>
+
+    <h2>4. Permissions &amp; Website Access</h2>
+    <ul>
+      <li><strong><code>tabs</code>:</strong> Used to reuse an existing Google Maps tab on search, detect Maps search URL updates to reset batch progress and sync popup fields, check open tab URLs to prevent duplicates, and open business websites in background tabs.</li>
+      <li><strong><code>storage</code> &amp; <code>unlimitedStorage</code>:</strong> Used to store session inputs and retain the local list of visited domains, URLs, and place IDs so duplicate websites are permanently skipped without hitting default storage quota limits.</li>
+      <li><strong>Host access (Google Maps &amp; websites):</strong> On <code>google.com/maps/*</code> and <code>maps.google.com/*</code>, the extension renders its Start/Stop control panel, reads business website links from visible listings, and highlights visited cards. On other <code>http://*/*</code> and <code>https://*/*</code> pages, the script runs <em>only</em> on background tabs opened by the extension to locate the Contact Us page (with <code>/contact</code> and <code>/contact-us</code> fallback) and scroll directly to the enquiry form. It takes no action on tabs you open yourself.</li>
+    </ul>
+
+    <h2>5. Third-Party Sharing &amp; Limited Use</h2>
+    <p>
+      MapLeads Finder does not sell, rent, or transfer user data to third parties. The extension complies fully with the Google Chrome Web Store User Data Policy, including the Limited Use requirements. All data access is strictly limited to providing the extension's single core purpose.
+    </p>
+
+    <h2>6. Deleting Your Data</h2>
+    <p>
+      You can delete all locally stored extension data at any time by removing (uninstalling) MapLeads Finder from <code>chrome://extensions</code> or clearing extension storage in your browser settings.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      If this Privacy Policy is updated to reflect future changes in functionality, the revised version will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy or MapLeads Finder, please contact us at:
+      <a href="mailto:sonusaharmars45@gmail.com">sonusaharmars45@gmail.com</a>
+    </p>
+
+    <footer class="footer">
+      &copy; 2026 MapLeads Finder. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
